@@ -75,7 +75,7 @@ h1 {
 .button:hover { background: var(--panel); border-color: var(--muted); }
 .text-link { color: var(--text); }
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
-.portrait img { width: 100%; height: auto; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: 44% 42%; border-radius: 6px; filter: grayscale(1); }
+.portrait img { width: 100%; height: auto; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: 44% 42%; border-radius: 6px; }
 
 .site-footer {
   flex-wrap: wrap;
