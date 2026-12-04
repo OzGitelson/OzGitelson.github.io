@@ -123,7 +123,7 @@ h3 { font-size: clamp(1.08rem, 2.2vw, 1.38rem); line-height: 1.35; font-weight: 
   .shell { width: calc(100% - 40px); }
   .site-header { min-height: 70px; }
   .hero { grid-template-columns: 1fr; gap: 34px; padding-block: 52px 34px; }
-  .portrait { width: min(100%, 430px); }
+  .portrait { grid-row: 1; width: min(100%, 430px); }
   .portrait img { aspect-ratio: 5 / 4; }
   .publication { grid-template-columns: 1fr; padding-block: 19px; }
   .year { padding-top: 0; }
