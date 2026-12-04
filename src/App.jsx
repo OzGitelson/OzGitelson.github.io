@@ -17,7 +17,6 @@ function Header({ page }) {
   return (
     <header className="site-header shell">
       <a className="brand" href="/" aria-label="Oz Gitelson home">
-        <span className="brand-mark" aria-hidden="true">OG</span>
         <span>Oz Gitelson</span>
       </a>
       <nav aria-label="Main navigation">
@@ -46,22 +45,17 @@ function Home() {
     <>
       <section className="hero">
         <div className="intro">
-          <h1>Hi, I’m <em>Oz.</em></h1>
+          <h1>Hi, I’m Oz.</h1>
           <p className="lead">I work on healthcare problems at <strong>Palantir.</strong></p>
           <p>Before that, I studied computer science at Yale and worked in the Social Robotics Lab, where I built systems for human–robot collaboration and multimodal stress detection.</p>
           <div className="hero-actions">
             <a className="button" href="/past-work/">Explore past work <Arrow /></a>
-            <a className="text-link" href={email}>Get in touch <Arrow external /></a>
           </div>
         </div>
         <div className="portrait">
           <img src="/assets/images/headshot.jpeg" alt="Oz Gitelson" width="3031" height="2487" fetchPriority="high" />
         </div>
       </section>
-      <nav className="work-links" aria-label="Explore past work">
-        <a href="/past-work/#publications">Publications <Arrow /></a>
-        <a href="/past-work/#projects">Projects <Arrow /></a>
-      </nav>
     </>
   );
 }
@@ -75,7 +69,7 @@ function Work() {
   return (
     <>
       <div className="work-heading">
-        <h1>Past <em>work.</em></h1>
+        <h1>Past work.</h1>
         <nav aria-label="On this page">
           <a href="#publications">Publications <span aria-hidden="true">↓</span></a>
           <a href="#projects">Projects <span aria-hidden="true">↓</span></a>
