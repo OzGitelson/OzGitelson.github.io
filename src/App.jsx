@@ -9,7 +9,8 @@ export function pageFor(pathname) {
 }
 
 function Arrow({ external = false }) {
-  return <span aria-hidden="true">{external ? '↗' : '→'}</span>;
+  if (external) return <span className="outbound-arrow" aria-hidden="true" />;
+  return <span aria-hidden="true">→</span>;
 }
 
 function Header({ page }) {
