@@ -41,6 +41,26 @@ export const publications = [
 
 export const projects = [
   {
+    title: 'Goal Inference at Critical Decision Points',
+    description: 'My coauthors and I built a planner that chooses actions to move a task toward moments when people with different goals would act differently. It weighs how much an action helps with the task against how much it could reveal about the person’s goal. In cooking and hide-and-seek experiments, the planner identified goals earlier and more accurately than the baselines.',
+    paper: 'https://doi.org/10.1007/s10514-026-10267-2',
+  },
+  {
+    title: 'BALI: Inferring Goals from Actions and Language',
+    description: 'My coauthors and I built BALI to help a robot infer a collaborator’s goal from what they say and do, even when the goal is new to the robot. It asks a clarifying question when the expected benefit outweighs the interruption. In collaborative cooking tests, it made fewer mistakes and produced more stable goal predictions than the baselines.',
+    paper: 'https://arxiv.org/abs/2512.04453',
+  },
+  {
+    title: 'Robot Planning for Changing Human Goals',
+    description: 'My coauthors and I built a planner that notices when a person’s actions stop fitting their apparent goal. When that happens, the robot reassesses earlier actions and chooses a next move that helps with the task while revealing more about the new goal. In cooking tasks with up to 30 recipes, the system recovered quickly after a goal change and reduced completion time.',
+    paper: 'https://arxiv.org/abs/2511.15914',
+  },
+  {
+    title: 'Permissive Reactive Robot Task Planning',
+    description: 'My coauthors and I built a planner that lets a robot adapt to a person pursuing an independent goal and ask for help only when it needs cooperation to keep making progress. The planner provides formal guarantees for the robot’s task, which is specified in temporal logic. We tested it with a Franka Panda arm manipulating blocks and in Overcooked-AI.',
+    paper: 'https://arxiv.org/abs/2510.12662',
+  },
+  {
     title: 'MAS Dataset',
     image: 'mas_dataset.png',
     alt: 'Examples from the multimodal stress dataset',
@@ -50,7 +70,8 @@ export const projects = [
     title: 'Multimodal Stress Detector',
     image: 'icmi2024.png',
     alt: 'Multimodal stress detection research',
-    description: 'I designed an audio-visual stress detector that uses late fusion to interpret expressions of stress across multiple modalities. This approach allows the system to combine the strength of multiple modalities while maintaining robust performance even when some are unavailable. This system achieved an F1 score of 0.85 on the MAS dataset.',
+    description: 'My coauthors and I built a detector that combines predictions from facial expressions, tone of voice, the sentiment of what someone says, and fidgeting. We compared three ways of combining the signals and achieved an F1 score of 0.85 for distinguishing stressed from non-stressed clips on the MAS dataset.',
+    paper: 'https://doi.org/10.1145/3678957.3685717',
   },
   {
     title: 'Ommie',
@@ -66,8 +87,8 @@ export const projects = [
   },
 ];
 
-export const email = 'mailto:oz.gitelson@yale.edu';
 export const profiles = [
+  ['Email', 'mailto:oz.gitelson@yale.edu'],
   ['GitHub', 'https://github.com/OzGitelson'],
   ['LinkedIn', 'https://linkedin.com/in/oz-gitelson/'],
   ['Google Scholar', 'https://scholar.google.com/citations?user=LinR27sAAAAJ'],

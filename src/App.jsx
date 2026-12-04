@@ -1,5 +1,5 @@
 import React from 'react';
-import { email, profiles, projects, publications } from './content.js';
+import { profiles, projects, publications } from './content.js';
 
 export function pageFor(pathname) {
   const path = pathname.replace(/\/+$/, '');
@@ -30,7 +30,6 @@ function Header({ page }) {
 function Footer() {
   return (
     <footer className="site-footer shell">
-      <p>I like solving hard problems. If you have an interesting one, <a href={email}>reach out.</a></p>
       <nav aria-label="Elsewhere">
         {profiles.map(([label, url]) => (
           <a href={url} key={url}>{label} <Arrow external /></a>
@@ -101,12 +100,17 @@ function Work() {
       <section className="work-section" id="projects" aria-labelledby="projects-heading">
         <div className="section-heading"><h2 id="projects-heading">Projects</h2></div>
         <ul className="project-grid">
-          {projects.map(({ title, image, alt, description }) => (
+          {projects.map(({ title, image, alt, description, paper }) => (
             <li className="project" key={title}>
-              <img src={`/assets/images/${image}`} alt={alt} loading="lazy" decoding="async" />
+              {image && <img src={`/assets/images/${image}`} alt={alt} loading="lazy" decoding="async" />}
               <div className="project-copy">
                 <h3>{title}</h3>
                 <p>{description}</p>
+                {paper && (
+                  <div className="paper-links">
+                    <a href={paper} aria-label={`Read the paper: ${title}`}>Read the paper <Arrow external /></a>
+                  </div>
+                )}
               </div>
             </li>
           ))}

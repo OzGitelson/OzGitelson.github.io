@@ -85,7 +85,6 @@ h1 {
   font-size: .85rem;
   line-height: 1.5;
 }
-.site-footer p a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 .site-footer nav { flex-wrap: wrap; }
 
 .work-heading { padding-block: clamp(58px, 8vw, 105px) clamp(28px, 4vw, 42px); }
