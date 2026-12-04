@@ -42,21 +42,29 @@ export const publications = [
 export const projects = [
   {
     title: 'Goal Inference at Critical Decision Points',
+    image: 'critical-decision-points.webp',
+    alt: 'Labeled robot arm, ingredients, and utensils in the collaborative cooking experiment',
     description: 'My coauthors and I built a planner that chooses actions to move a task toward moments when people with different goals would act differently. It weighs how much an action helps with the task against how much it could reveal about the person’s goal. In cooking and hide-and-seek experiments, the planner identified goals earlier and more accurately than the baselines.',
     paper: 'https://doi.org/10.1007/s10514-026-10267-2',
   },
   {
     title: 'BALI: Inferring Goals from Actions and Language',
+    image: 'bali-cooking.webp',
+    alt: 'Two cooking trials showing human and robot actions, clarifying questions, and predicted recipes',
     description: 'My coauthors and I built BALI to help a robot infer a collaborator’s goal from what they say and do, even when the goal is new to the robot. It asks a clarifying question when the expected benefit outweighs the interruption. In collaborative cooking tests, it made fewer mistakes and produced more stable goal predictions than the baselines.',
     paper: 'https://arxiv.org/abs/2512.04453',
   },
   {
     title: 'Robot Planning for Changing Human Goals',
+    image: 'adaptive-goal-planning.webp',
+    alt: 'A robot reassesses whether a person is making a salad after they pick up chocolate',
     description: 'My coauthors and I built a planner that notices when a person’s actions stop fitting their apparent goal. When that happens, the robot reassesses earlier actions and chooses a next move that helps with the task while revealing more about the new goal. In cooking tasks with up to 30 recipes, the system recovered quickly after a goal change and reduced completion time.',
     paper: 'https://arxiv.org/abs/2511.15914',
   },
   {
     title: 'Permissive Reactive Robot Task Planning',
+    image: 'permissive-planning.webp',
+    alt: 'A Franka Panda arm places a block on the experiment grid',
     description: 'My coauthors and I built a planner that lets a robot adapt to a person pursuing an independent goal and ask for help only when it needs cooperation to keep making progress. The planner provides formal guarantees for the robot’s task, which is specified in temporal logic. We tested it with a Franka Panda arm manipulating blocks and in Overcooked-AI.',
     paper: 'https://arxiv.org/abs/2510.12662',
   },
@@ -64,6 +72,7 @@ export const projects = [
     title: 'MAS Dataset',
     image: 'mas_dataset.png',
     alt: 'Examples from the multimodal stress dataset',
+    paper: 'https://doi.org/10.1145/3678957.3685717',
     description: 'I curated a dataset of 353 short clips of people in monologue scenarios experiencing stress. Each clip is annotated for stress across four audio-visual modalities. Labels are high quality, with an inter-rater reliability of 0.85, significantly higher than comparable datasets.',
   },
   {
