@@ -50,9 +50,7 @@ plugins:
 
 permalink: /:title
 header_pages:
-  - publications.md
-  - projects.md
-  - resume.md
+  - past-work.md
 
 # Exclude from processing.
 # The following items will not be processed, by default.
