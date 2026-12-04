@@ -8,6 +8,30 @@ permalink: /past-work
 
 \* indicates equal contribution
 
+### Robots Influencing Humans to Reveal Their Goals during Collaboration and Competition
+
+Debasmita Ghose\*, **Oz Gitelson**\*, Michal Lewkowicz, Jake Brawer, Alessandro Roncone, Marynel Vazquez, Brian Scassellati
+
+*Autonomous Robots*, 50, article 38 (2026) · [Paper](https://doi.org/10.1007/s10514-026-10267-2)
+
+### Open-Ended Goal Inference through Actions and Language for Human-Robot Collaboration
+
+Debasmita Ghose, **Oz Gitelson**, Marynel Vázquez, Brian Scassellati
+
+*ACM/IEEE International Conference on Human-Robot Interaction (HRI)*, 2026 · [Paper](https://doi.org/10.1145/3757279.3785540) · [arXiv](https://arxiv.org/abs/2512.04453)
+
+### I’ve Changed My Mind: Robots Adapting to Changing Human Goals during Collaboration
+
+Debasmita Ghose\*, **Oz Gitelson**\*, Ryan Jin, Grace Abawe, Marynel Vázquez, Brian Scassellati
+
+*IEEE Robotics and Automation Letters*, 11(2), 1490–1497 (2026) · [Open-access version](https://arxiv.org/abs/2511.15914)
+
+### Maximal Adaptation, Minimal Guidance: Permissive Reactive Robot Task Planning with Humans in the Loop
+
+**Oz Gitelson**, Satya Prakash Nayak, Ritam Raha, Anne-Kathrin Schmuck
+
+*arXiv preprint*, 2025 · [Preprint](https://arxiv.org/abs/2510.12662)
+
 ### Integrating Multimodal Affective Signals for Stress Detection from Audio-Visual Data
 ![Stress Detection](/assets/images/icmi2024.png) <br><br>
 Debasmita Ghose\*, __Oz Gitelson__\*, Brian Scassellati
